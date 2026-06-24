@@ -1,0 +1,27 @@
+[package]
+name = "decamelize-keys"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+description = "Recursively convert the keys of a JSON object from camelCase to a separated lower-case (e.g. fooBar -> foo_bar). A faithful port of the decamelize-keys npm package."
+documentation = "https://docs.rs/decamelize-keys"
+repository = "https://github.com/trananhtung/decamelize-keys"
+homepage = "https://github.com/trananhtung/decamelize-keys"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["decamelize", "keys", "object", "json", "snake-case"]
+categories = ["text-processing", "value-formatting"]
+authors = ["trananhtung"]
+exclude = ["/.github", "/.gitignore"]
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+decamelize = "0.1"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "warn"
+pedantic = "warn"
